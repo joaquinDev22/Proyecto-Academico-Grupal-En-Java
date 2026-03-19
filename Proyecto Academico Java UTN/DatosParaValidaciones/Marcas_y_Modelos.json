@@ -1,0 +1,13 @@
+{
+  "MarcaModeloAuto":{
+    "Renault": ["Kangoo", "Master", "Trafic"],
+    "Peugeot": ["Partner", "Expert", "Boxer"],
+    "Fiat": ["Fiorino", "Dobló Cargo", "Ducato"],
+    "Mercedes-Benz": ["Sprinter", "Vito","Citan"]
+  },
+  "MarcaModeloCamion":{
+    "Scania": ["P280", "P320", "S500"],
+    "Volvo": ["VM 220", "VM 330", "FH 540"],
+    "Iveco": ["Daily 70C17", "Eurocargo 170E", "Tector 240E"]
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "marca":"Mercedes-Benz",
+    "tipo":"Auto",
+    "cargamax":200,
+    "modelo":"Sprinter",
+    "Mantenimiento":false,
+    "patente":"AA444AA",
+    "disponible":false
+  },
+  {
+    "marca":"Mercedes-Benz",
+    "tipo":"Auto",
+    "cargamax":200,
+    "modelo":"Vito",
+    "Mantenimiento":false,
+    "patente":"ABC133",
+    "disponible":false
+  },
+  {
+    "marca":"Fiat",
+    "tipo":"Auto",
+    "cargamax":200,
+    "modelo":"Ducato",
+    "Mantenimiento":false,
+    "patente":"BBB666",
+    "disponible":true
+  },
+  {
+    "marca":"Mercedes-Benz","tipo":"Auto","cargamax":200,"modelo":"Sprinter","Mantenimiento":false,"patente":"AA333AA","disponible":false},{"marca":"Renault","tipo":"Auto","cargamax":200,"modelo":"Kangoo","Mantenimiento":false,"patente":"AA555AA","disponible":false},{"marca":"Fiat","tipo":"Auto","cargamax":200,"modelo":"Dobló Cargo","Mantenimiento":false,"patente":"CA111CA","disponible":false},{"marca":"Renault","tipo":"Auto","cargamax":200,"modelo":"Kangoo","Mantenimiento":false,"patente":"DDD333","disponible":false},{"marca":"Mercedes-Benz","tipo":"Auto","cargamax":200,"modelo":"Citan","Mantenimiento":false,"patente":"AA222AA","disponible":false},{"marca":"Volvo","tipo":"Camion","cargamax":500,"modelo":"VM 220","Mantenimiento":false,"patente":"AAA123","disponible":true},{"marca":"Volvo","tipo":"Camion","cargamax":500,"modelo":"VM 220","Mantenimiento":false,"patente":"AAA122","disponible":true}]

@@ -1,0 +1,37 @@
+{
+  "Pedidos": [
+    {
+      "idPedido": 1,
+      "fecha": "2025-05-18",
+      "comercio": {
+        "nombre": "Kiosco El Sol"
+      },
+      "factura": {
+        "idFactura": 101
+      },
+      "montoTotal": 4500.50
+    },
+    {
+      "idPedido": 2,
+      "fecha": "2025-05-19",
+      "comercio": {
+        "nombre": "Panadería San José"
+      },
+      "factura": {
+        "idFactura": 102
+      },
+      "montoTotal": 8200.00
+    },
+    {
+      "idPedido": 3,
+      "fecha": "2025-05-20",
+      "comercio": {
+        "nombre": "Librería Central"
+      },
+      "factura": {
+        "idFactura": 103
+      },
+      "montoTotal": 3200.75
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "Zonas":{
+    "Zona A":[
+      "Av. Colón 1850",
+      "Santiago del Estero 1700",
+      "La Rioja 1850"
+    ],
+    "Zona B":[
+      "Av. Constitución 5900",
+      "Carlos Tejedor 5800",
+      "Estrada 6000"
+    ],
+    "Zona C":[
+      "Juan B. Justo 3500",
+      "Guemes 2900",
+      "Alvarado 4100"
+    ],
+    "Zona D":[
+      "Mario Bravo 2200",
+      "Fortunato de la Plaza 6800",
+      "Av. Edison 1500"
+    ]
+  }
+}

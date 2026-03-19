@@ -1,0 +1,37 @@
+{
+  "Comercios": [
+    {
+      "nombre": "Kiosco El Sol",
+      "duenio": {
+        "nombre": "Marcelo",
+        "apellido": "Gómez",
+        "dni": "30111222",
+        "telefono": "2235001122"
+      },
+      "direccion": "Av. Colón 1850",
+      "zona": "Zona A"
+    },
+    {
+      "nombre": "Librería Central",
+      "duenio": {
+        "nombre": "Laura",
+        "apellido": "Martínez",
+        "dni": "28444666",
+        "telefono": "2236009988"
+      },
+      "direccion": "Guemes 2900",
+      "zona": "Zona C"
+    },
+    {
+      "nombre": "Panadería San José",
+      "duenio": {
+        "nombre": "Ricardo",
+        "apellido": "Sosa",
+        "dni": "27555888",
+        "telefono": "2234507766"
+      },
+      "direccion": "Av. Constitución 5900",
+      "zona": "Zona B"
+    }
+  ]
+}
